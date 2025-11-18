@@ -1,0 +1,50 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2a2438;
+    color: white;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 400px;
+}
+
+.counter {
+    font-size: 40px;
+    padding-bottom: 1rem;
+}
+
+.loading_bar_ground {
+    border: none;
+    border-radius: 5px;
+    height: 10px;
+    width: 100%;
+    position: absolute;
+    background-color: #fff;
+    bottom: 0;
+    left: 0;
+}
+
+.loading_bar_front {
+    left: 0;
+    bottom: 0;
+    border: none;
+    position: absolute;
+    background-color: #8970cfff;
+    border-radius: 5px;
+    height: 10px;
+    width: 100%;
+}
